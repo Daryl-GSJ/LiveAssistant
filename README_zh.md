@@ -4,6 +4,8 @@
 
 ### Assist in Real-World Live Social Streams
 
+**ICLR 2027 · 已录用**
+
 *让模型学会 **什么时候保持沉默**、**该记住什么**，以及 **该把话说给谁**。*
 
 <p>
