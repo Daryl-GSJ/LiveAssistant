@@ -37,6 +37,10 @@
   <br><sub><b>From query-driven answers to proactive decision trajectories.</b> LiveAssistant decides whether to act, when to act, whom to address, and what to say.</sub>
 </div>
 
+### Beyond livestreams
+
+Like OpenAI’s [Skydive](https://openai.com/index/meet-skydive/), which watches the screen as it acts, Live Assistant reasons over streaming inputs in real time. It combines selective memory of earlier events with live audience reactions to infer unspoken needs and decide whether, when, and whom to help. An embodied assistant could remember where a teammate left a screwdriver, notice them looking for it, and offer to hand it back.
+
 ## Live qualitative cases
 
 <div align="center">
